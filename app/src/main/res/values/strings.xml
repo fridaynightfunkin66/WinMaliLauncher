@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WinMali</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_containers">Contenedores</string>
+    <string name="nav_gamepad">Gamepad</string>
+    <string name="nav_runtimes">Motores</string>
+</resources>

@@ -1,5 +1,7 @@
 # WinMali Launcher (`.apk`)
 
+> **Descarga directa (v1.0.0):** [Descargar WinMali-v1.0.0.apk](https://github.com/fridaynightfunkin66/WinMaliLauncher/raw/main/releases/WinMali-v1.0.0.apk) (`4.6 MB`)
+
 App Android estilo launcher/configurador inspirada en **Winlator** y pensada para teléfonos con **MediaTek (Helio G81 Ultra, G85, G99, Dimensity)**, **Unisoc (T606–T620, T700+)** y **Samsung Exynos** con GPUs **ARM Mali**.
 
 > **Nota importante:** Este APK **no incluye Wine, Box64 ni el `rootfs` Linux (~150–500 MB)**, por lo que **no ejecuta archivos `.exe` por sí solo**. Para ejecutar juegos y apps reales de Windows necesitas instalar un motor real como **Orion Emu**, **Winlator Mali (Bionic 1.2.1)** o **Winlator Oficial (v11.x)** (la app los detecta automáticamente y abre sus páginas oficiales de GitHub Releases).
